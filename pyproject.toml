@@ -1,0 +1,20 @@
+[project]
+name = "bitcoin-quantum-exposure"
+version = "0.1.0"
+description = "Offline assistant for Bitcoin public-key exposure."
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "Anna A. MacMillan" }]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-q --cov --cov-report=term-missing --cov-fail-under=85"
+pythonpath = ["skills/bitcoin-quantum-exposure/scripts"]
+
+[tool.coverage.run]
+source = ["bqe", "classify", "scan_code", "render_report", "lint_skill", "lint_style"]
+
+[tool.coverage.report]
+show_missing = true
+skip_empty = true

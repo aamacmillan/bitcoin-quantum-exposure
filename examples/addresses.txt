@@ -1,0 +1,8 @@
+# BIP 173 mainnet P2WPKH. Public key 0279BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798.
+bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4
+# BIP 173 mainnet P2WSH. The witness script in the BIP is the same key and OP_CHECKSIG.
+bc1qrp33g0q5c5txsp9arysrx4k6zdkfs4nce4xj0gdcccefvpysxf3qccfmv3
+# BIP 350 mainnet P2TR. Witness program is the x-only secp256k1 generator.
+bc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqzk5jj0
+# Regtest P2WPKH for the same 20-byte program. HRP bcrt is CRegTestParams in bitcoin/bitcoin chainparams.cpp.
+bcrt1qw508d6qejxtdg4y5r3zarvary0c5xw7kygt080

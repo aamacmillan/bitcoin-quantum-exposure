@@ -1,0 +1,12 @@
+{
+  "name": "bitcoin-quantum-exposure",
+  "displayName": "Bitcoin quantum exposure",
+  "version": "0.1.0",
+  "description": "Find where Bitcoin public keys are already revealed, rank that exposure, and write QUANTUM_EXPOSURE.md from local files.",
+  "author": {
+    "name": "Anna A. MacMillan"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/aamacmillan/bitcoin-quantum-exposure",
+  "keywords": ["bitcoin", "descriptors", "script"]
+}

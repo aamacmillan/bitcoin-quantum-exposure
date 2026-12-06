@@ -1,0 +1,14 @@
+{
+  "name": "aamacmillan-bitcoin-quantum-exposure",
+  "description": "Marketplace entry for the bitcoin-quantum-exposure skill.",
+  "owner": {
+    "name": "Anna A. MacMillan"
+  },
+  "plugins": [
+    {
+      "name": "bitcoin-quantum-exposure",
+      "source": "./",
+      "description": "Find where Bitcoin public keys are already revealed, rank that exposure, and write QUANTUM_EXPOSURE.md from local files."
+    }
+  ]
+}
